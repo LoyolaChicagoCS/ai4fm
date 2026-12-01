@@ -139,7 +139,7 @@ The AI4FM research group brings together faculty and students from Loyola Univer
 
       PhD Student
 
-      .. image:: ../_static/images/people/bisharat.png
+      .. image:: ../_static/images/people/bisharat.jpg
          :alt: Arslan Bisharat
          :class: profile-photo
          :width: 200px
