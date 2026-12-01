@@ -12,6 +12,10 @@ The AI4FM research group brings together faculty and students from Loyola Univer
       :margin: 0
       :class-card: team-card
 
+      .. rst-class:: team-role
+
+      Faculty Advisor
+
       .. image:: ../_static/images/people/abuhamad.jpg
          :alt: Mohammed Abuhamad
          :class: profile-photo
@@ -31,6 +35,10 @@ The AI4FM research group brings together faculty and students from Loyola Univer
    .. grid-item-card::
       :margin: 0
       :class-card: team-card
+
+      .. rst-class:: team-role
+
+      Faculty Advisor
 
       .. image:: ../_static/images/people/laufer.jpg
          :alt: Konstantin Laufer
@@ -53,6 +61,35 @@ The AI4FM research group brings together faculty and students from Loyola Univer
       :margin: 0
       :class-card: team-card
 
+      .. rst-class:: team-role
+
+      Faculty Advisor
+
+      .. image:: ../_static/images/people/silva.jpg
+         :alt: Yasin Silva
+         :class: profile-photo
+         :width: 200px
+
+      **Yasin Silva**
+
+      *Professor of Computer Science and Data Science Graduate Program Director, Loyola University Chicago*
+
+      Directs the BullyBlocker Lab. Research covers social media analysis, online
+      misbehavior and cyberbullying detection, big data, scalable database systems, and
+      fairness and transparency in AI. PhD from Purdue University.
+
+      `Website <https://ysilva.cs.luc.edu/>`__ |
+      `Profile <https://www.luc.edu/cs/aboutus/people/profiles/silvayasin.shtml>`__ |
+      `Email <mailto:ysilva1@luc.edu>`__
+
+   .. grid-item-card::
+      :margin: 0
+      :class-card: team-card
+
+      .. rst-class:: team-role
+
+      Faculty Advisor
+
       .. image:: ../_static/images/people/thiruvathukal.png
          :alt: George K. Thiruvathukal
          :class: profile-photo
@@ -74,6 +111,10 @@ The AI4FM research group brings together faculty and students from Loyola Univer
       :margin: 0
       :class-card: team-card
 
+      .. rst-class:: team-role
+
+      Faculty Advisor
+
       .. image:: ../_static/images/people/wang.jpg
          :alt: TaiNing Wang
          :class: profile-photo
@@ -93,6 +134,10 @@ The AI4FM research group brings together faculty and students from Loyola Univer
    .. grid-item-card::
       :margin: 0
       :class-card: team-card
+
+      .. rst-class:: team-role
+
+      PhD Student
 
       .. image:: ../_static/images/people/bisharat.png
          :alt: Arslan Bisharat
@@ -115,6 +160,10 @@ The AI4FM research group brings together faculty and students from Loyola Univer
       :margin: 0
       :class-card: team-card
 
+      .. rst-class:: team-role
+
+      PhD Student
+
       .. image:: ../_static/images/people/nazari.png
          :alt: Mujtaba Nazari
          :class: profile-photo
@@ -135,6 +184,10 @@ The AI4FM research group brings together faculty and students from Loyola Univer
       :margin: 0
       :class-card: team-card
 
+      .. rst-class:: team-role
+
+      M.S. Student
+
       .. image:: ../_static/images/people/bhadauria.jpeg
          :alt: Khushboo Bhadauria
          :class: profile-photo
@@ -153,6 +206,10 @@ The AI4FM research group brings together faculty and students from Loyola Univer
    .. grid-item-card::
       :margin: 0
       :class-card: team-card
+
+      .. rst-class:: team-role
+
+      Undergraduate Student
 
       .. image:: ../_static/images/people/bsantos.png
          :alt: Beatriz Santos
@@ -173,24 +230,9 @@ The AI4FM research group brings together faculty and students from Loyola Univer
       :margin: 0
       :class-card: team-card
 
-      .. image:: ../_static/images/people/ramos.png
-         :alt: Anisa Ramos
-         :class: profile-photo
-         :width: 200px
+      .. rst-class:: team-role
 
-      **Anisa Ramos**
-
-      *B.S. Computer Science, Loyola University Chicago*
-
-      Anisa joined the AI4FM group in Spring 2026 with a background in Computer Science
-      from Loyola University Chicago. Research interests include large language models
-      and formal methods.
-
-      `GitHub <https://github.com/Anisa098>`__
-
-   .. grid-item-card::
-      :margin: 0
-      :class-card: team-card
+      Undergraduate Student
 
       .. image:: ../_static/images/people/khan.png
          :alt: Ayaan Khan
@@ -217,6 +259,10 @@ Alumni
       :margin: 0
       :class-card: team-card
 
+      .. rst-class:: team-role
+
+      Alumni Volunteer
+
       .. image:: ../_static/images/people/ortiz.png
          :alt: Brian Ortiz
          :class: profile-photo
@@ -237,6 +283,10 @@ Alumni
       :margin: 0
       :class-card: team-card
 
+      .. rst-class:: team-role
+
+      Alumni Volunteer
+
       .. image:: ../_static/images/people/spencer.png
          :alt: Eric Spencer
          :class: profile-photo
@@ -252,3 +302,26 @@ Alumni
       `Website <https://ericspencer.us>`__ |
       `GitHub <https://github.com/EricSpencer00>`__ |
       `Email <mailto:espencer2@luc.edu>`__
+
+   .. grid-item-card::
+      :margin: 0
+      :class-card: team-card
+
+      .. rst-class:: team-role
+
+      Alumni
+
+      .. image:: ../_static/images/people/ramos.png
+         :alt: Anisa Ramos
+         :class: profile-photo
+         :width: 200px
+
+      **Anisa Ramos**
+
+      *B.S. Computer Science, Loyola University Chicago*
+
+      Anisa joined the AI4FM group in Spring 2026 with a background in Computer Science
+      from Loyola University Chicago. Research interests include large language models
+      and formal methods.
+
+      `GitHub <https://github.com/Anisa098>`__
