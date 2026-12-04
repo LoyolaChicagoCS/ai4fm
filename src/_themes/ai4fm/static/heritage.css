@@ -200,7 +200,7 @@ a:visited{color:var(--maroon)}.site-header .wordmark:visited,.site-header nav a:
 /* Team directory: portrait above compact copy, following the reference's columns. */
 .team-page .page-layout { display: block; max-width: 1080px; }
 .team-page .page-toc { display: none; }
-.team-page .article-body > section > p { margin-bottom: 36px; }
+.team-page .article-body > section > p { margin-bottom: 36px; max-width: none; }
 .team-page .team-card { border: 0; }
 .team-page .team-card .sd-card-body { padding: 0 0 24px; }
 .team-page .team-card img.profile-photo {
